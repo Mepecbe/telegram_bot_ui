@@ -3,11 +3,11 @@ import { TelegramResult, Message } from "../tg";
 import { BaseInterfaceManager } from "./interface-manager";
 
 
-export type InterfaceMenuBuildParams<T extends BaseInterfaceManager> = {
+type InterfaceMenuBuildParams<T extends BaseInterfaceManager> = {
 	interfaceManager: T;
 };
 
-export abstract class InterfaceMenu<PresentMenuSettings, InterfaceManager extends BaseInterfaceManager> {
+abstract class InterfaceMenu<PresentMenuSettings, InterfaceManager extends BaseInterfaceManager> {
 	protected interfaceManager: InterfaceManager;
 	protected bot: Telegram;
 
@@ -29,4 +29,9 @@ export abstract class InterfaceMenu<PresentMenuSettings, InterfaceManager extend
 		data: PresentMenuSettings,
 		fakedText?: string,
 	): Promise<TelegramResult<Message> | null>;
+}
+
+export {
+	InterfaceMenuBuildParams,
+	InterfaceMenu
 }

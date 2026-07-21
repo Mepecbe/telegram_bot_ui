@@ -5,11 +5,11 @@ import { CallbackQuery, TelegramClient } from "../tg";
 import { IBotIdGetter } from "./types";
 
 
-export type BaseInterfaceManagerBuildParams = {
+type BaseInterfaceManagerBuildParams = {
 	telegramController: Telegram;
 };
 
-export abstract class BaseInterfaceManager {
+abstract class BaseInterfaceManager {
 	protected telegramController: Telegram;
 
 	constructor(params: BaseInterfaceManagerBuildParams) {
@@ -45,4 +45,10 @@ export abstract class BaseInterfaceManager {
 
 		throw new Error(`Bot ${bot} not found!`);
 	}
+}
+
+
+export {
+	BaseInterfaceManagerBuildParams,
+	BaseInterfaceManager
 }

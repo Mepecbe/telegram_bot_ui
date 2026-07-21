@@ -1,3 +1,5 @@
-export interface IBotIdGetter {
+interface IBotIdGetter {
 	getId(): number | Promise<number>;
 }
+
+export { IBotIdGetter }

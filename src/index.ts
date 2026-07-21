@@ -72,6 +72,9 @@ export * from "./form-types";
 export * from "./menu-types";
 export * from "./inline-types";
 export { CommandArgTypes } from "./command-terminal";
+export * from "./ui-components/interface-manager";
+export * from "./ui-components/types";
+export * from "./ui-components/ui-menu-types";
 
 export type EditMessageTextMessage = {
 	chat: {
