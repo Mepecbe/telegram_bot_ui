@@ -60,7 +60,7 @@ import {
 } from "./types/types";
 import assert from "assert";
 import { Event } from "../events-listener";
-import axios, { Axios, AxiosInstance } from "axios";
+import axios, { Axios, AxiosInstance, AxiosRequestConfig } from "axios";
 import { SafeResult } from "@mepecbe/safe-result";
 import delay from "delay";
 import { HttpStatusCode } from "axios";
@@ -1831,7 +1831,7 @@ export class TelegramClient {
 		const path: string = util.format(RAW_QUERY, this.token, method);
 		const data = params;
 
-		const options: axios.AxiosRequestConfig = {
+		const options: AxiosRequestConfig = {
 			timeout: timeout,
 			headers: Object.assign(
 				{

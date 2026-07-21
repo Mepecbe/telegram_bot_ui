@@ -66,6 +66,7 @@ import assert from "node:assert";
 import delay from "delay";
 import { SafeResult } from "@mepecbe/safe-result";
 
+export * from "./tg/index"
 export * from "./types";
 export * from "./form-types";
 export * from "./menu-types";

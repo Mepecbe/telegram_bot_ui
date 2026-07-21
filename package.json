@@ -1,11 +1,14 @@
 {
-  "name": "tg_bot_lib",
+  "name": "@mepecbe/tg_bot_lib",
   "version": "1.0.0",
   "description": "",
   "license": "ISC",
   "author": "Nikita Volodko",
   "type": "commonjs",
-  "main": "index.js",
+  "repository": {
+	"type": "git",
+	"url": "https://github.com/Mepecbe/telegram_bot_ui"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -20,5 +23,12 @@
     "dotenv": "^17.4.2",
     "keyv": "^5.6.0",
     "uuid": "^14.0.1"
+  },
+
+  "main": "dist/index.js",
+  "exports": {
+	".": {
+		"types": "./dist/index.d.ts"
+	}
   }
 }
