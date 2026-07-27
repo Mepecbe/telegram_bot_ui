@@ -75,6 +75,7 @@ export { CommandArgTypes } from "./command-terminal";
 export * from "./ui-components/interface-manager";
 export * from "./ui-components/types";
 export * from "./ui-components/ui-menu-types";
+export * from "./storage/tg-cache";
 
 export type EditMessageTextMessage = {
 	chat: {
